@@ -1,0 +1,17 @@
+{
+  "type": "object",
+  "required": ["city", "start_date", "end_date", "overall_suggestions", "days", "weather_info"],
+  "properties": {
+    "city": { "type": "string" },
+    "start_date": { "type": "string", "format": "date" },
+    "end_date": { "type": "string", "format": "date" },
+    "overall_suggestions": { "type": "string" },
+    "weather_info": {
+      "type": "array"
+    },
+    "days": {
+      "type": "array",
+      "minItems": 1
+    }
+  }
+}
