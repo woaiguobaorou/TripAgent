@@ -6,3 +6,4 @@ data/
 PLAN.md
 .env
 .uv-cache/
+.idea/
